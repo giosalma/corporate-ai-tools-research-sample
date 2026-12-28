@@ -1,7 +1,8 @@
 # Project: 60 Corporate AI Tools, Researched and Cleaned
 
-**Said Salazar** · Web research, data entry and spreadsheet cleaning · Remote (UTC-5)
-[My profile](https://github.com/giosalma) · 🇪🇸 [Leer en español](./README.md)
+· Web research, data entry and spreadsheet cleaning
+
+[⬅️ Back to Profile Overview](https://github.com/giosalma) · 🇪🇸 [Ver en Español](./README.md)
 
 > **Practice project, not a real client.** The database is my own research on real products. The 24 "raw" records are simulated. The workbook is in Spanish.
 
