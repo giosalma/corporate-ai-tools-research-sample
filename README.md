@@ -1,7 +1,6 @@
 # Proyecto: 60 herramientas de IA corporativa, investigadas y depuradas
 
-**Said Salazar** · Investigación web, entrada de datos y limpieza de hojas de cálculo · Remoto (UTC-5)
-[LinkedIn](https://www.linkedin.com/in/saidsalazar) · [giosalma@hotmail.com](mailto:giosalma@hotmail.com) · [Mi perfil](https://github.com/giosalma) · 🇬🇧 [Read in English](./README.en.md)
+· [Mi perfil](https://github.com/giosalma) · 🇬🇧 [Read in English](./README.en.md)
 
 > **Proyecto de práctica, no de un cliente real.** La base es una investigación propia sobre productos reales. Los 24 registros "crudos" son simulados.
 
