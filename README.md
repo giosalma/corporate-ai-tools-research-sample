@@ -1,62 +1,54 @@
-# Proyecto: 60 herramientas de IA corporativa, investigadas y depuradas
+# Project: 60 Corporate AI Tools, Researched and Cleaned
 
-· Investigación web, entrada de datos y limpieza de hojas de cálculo
+· Web research, data entry and spreadsheet cleaning
 
-[⬅️ Volver al Índice del Portafolio](https://github.com/giosalma/giosalma/blob/main/es/README.md) · 🇬🇧 [Read in English](./README.en.md)
+[⬅️ Back to Portfolio Index](https://github.com/giosalma/giosalma/blob/main/en/README.md) · 🇪🇸 [Ver en Español](./README.es.md)
 
-> **Proyecto de práctica, no de un cliente real.** La base es una investigación propia sobre productos reales. Los 24 registros "crudos" son simulados.
+> **Practice project, not a real client.** The database is my own research on real products. The 24 "raw" records are simulated. The workbook is in Spanish.
 
-📥 **[Descargar el Excel](./Analisis_Herramientas_IA_Productividad_Corporativa_2026.xlsx)**
+📥 **[Download the Excel file](./Analisis_Herramientas_IA_Productividad_Corporativa_2026.xlsx)**
 
-![Resumen ejecutivo del catálogo](./img/Analisis_IA_Resumen_Ejecutivo.png)
+![Executive summary of the catalog](./img/Analisis_IA_Resumen_Ejecutivo.png)
 
-## Reto
+## Challenge
 
-Comparar herramientas de IA para una empresa suele acabar en una hoja con precios en distintas unidades, duplicados, enlaces rotos y datos sin fuente. Así no se puede filtrar ni sacar un promedio fiable.
+Comparing AI tools for a company often ends in a spreadsheet with mixed price units, duplicates, broken links and unsourced data. You can't filter it or trust its averages.
 
-## Qué hice
+## What I did
 
-1. **Investigué 60 herramientas** de 9 categorías: precio, plan gratis, integraciones y certificaciones de seguridad, con enlace a la fuente.
-2. **Las estructuré en 16 columnas** con listas desplegables, filtros y encabezados fijos. Cada precio indica su unidad (usuario, cuenta, capacidad o uso) y su fecha de verificación.
-3. **Limpié 24 registros simulados:** 22 con errores y 2 de control. La bitácora dice qué fallaba, cómo quedó y con qué regla.
-4. **Documenté** el diccionario de campos, las reglas y los datos que faltan.
+1. **Researched 60 tools** in 9 categories: price, free plan, integrations and security certifications, each with a source link.
+2. **Structured them in 16 columns** with dropdown lists, filters and frozen headers. Every price shows its unit (user, account, capacity or usage) and the date it was checked.
+3. **Cleaned 24 simulated records:** 22 with errors and 2 controls. The log shows what was wrong, the fix and the rule applied.
+4. **Documented** the data dictionary, the rules and the missing data.
 
-## Resultado
+## Results
 
-- **Precio medio de $21.06 por usuario/mes** en las 39 herramientas que cobran por usuario. Mezclando todas las unidades saldrían $29.05, una cifra engañosa.
-- **29 de 60 (48 %) son freemium** y 8 solo dan precio por cotización.
-- **Las 60 documentan SOC 2**, pero 49 publican que es Type II. El tipo es lo que conviene preguntar al proveedor.
-- **22 registros corregidos**, incluidos 3 duplicados y 9 precios inválidos.
+- **Average price of $21.06 per user/month** across the 39 tools that charge per user. Mixing all units would give $29.05, a misleading figure.
+- **29 of 60 tools (48%) are freemium**, and 8 only give prices by quote.
+- **All 60 document SOC 2**, but 49 state it is Type II. The type is what buyers should ask about.
+- **22 records corrected**, including 3 duplicates and 9 invalid prices.
 
-## Antes y después
+## Before and after
 
-| Campo | Dato crudo | Dato limpio |
+| Field | Raw | Clean |
 | :--- | :--- | :--- |
-| Precio | `$ 40 usd /mes` | `40.00` |
-| Precio | `1800` | `18.00` |
-| Fecha | `2026/22/12` | `2026-12-22` |
-| Proveedor | `aNtHrOpIc` | `Anthropic` |
+| Price | `$ 40 usd /mes` | `40.00` |
+| Price | `1800` | `18.00` |
+| Date | `2026/22/12` | `2026-12-22` |
+| Vendor | `aNtHrOpIc` | `Anthropic` |
 | URL | `htp://grammarly.com/compliance` | `https://www.grammarly.com/compliance` |
 
-![Bitácora de limpieza con los errores marcados por color](./img/Analisis_IA_Datos_Crudos.png)
+![Cleaning log with color-coded errors](./img/Analisis_IA_Datos_Crudos.png)
 
-## Qué hay en el Excel
+**Tools:** Microsoft Excel (`COUNTIFS`, `AVERAGEIFS`, `SUMPRODUCT`, `SEARCH`, data validation, charts) and web research.
 
-| Pestaña | Contenido |
-| :--- | :--- |
-| `Resumen Ejecutivo` | 4 indicadores, 2 tablas con fórmulas, 2 gráficos y 3 hallazgos |
-| `Datos Crudos y Limpieza` | 24 registros simulados y bitácora de correcciones |
-| `Base de Datos` | 60 herramientas en 16 columnas |
-| `Diccionario y Metodología` | Reglas por campo, listas maestras, vacíos y glosario |
+## Limits
 
-**Herramientas:** Microsoft Excel (`COUNTIFS`, `AVERAGEIFS`, `SUMPRODUCT`, `SEARCH`, validación de datos, gráficos) e investigación web.
+- Prices reflect the entry corporate tier checked on December 22 and 23, 2026, and may vary by segment (academic, nonprofit, enterprise), volume, or billing cycle (monthly vs. annual). Always confirm with the vendor before purchasing.
+- Older references for Tabnine and Akkio come from third parties and are flagged in the workbook.
+- The `Datos Crudos y Limpieza` tab (24 rows) is a simulated sample illustrating cleaning rules, not the raw input for the 60 real tools.
 
-## Límites
-
-- Los precios corresponden a la edición corporativa de entrada (22 y 23 de diciembre de 2026) y pueden variar según segmento (académico, ONG, empresa), volumen o periodicidad (mensual vs. anual); confirmar siempre en el proveedor antes de contratar.
-- Las referencias antiguas de Tabnine y Akkio vienen de terceros y están señaladas en el Excel.
-- La pestaña `Datos Crudos y Limpieza` (24 casos) es una muestra simulada para ilustrar las reglas de limpieza; no es el archivo de entrada de las 60 herramientas reales.
 
 ---
 
-**¿Tienes una hoja desordenada o necesitas investigar un mercado?** Escríbeme a [giosalma@hotmail.com](mailto:giosalma@hotmail.com) y dime qué necesitas.
+**Have a messy spreadsheet or a market to research?** Email me at [giosalma@hotmail.com](mailto:giosalma@hotmail.com) and tell me what you need.
