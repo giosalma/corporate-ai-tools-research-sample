@@ -2,7 +2,7 @@
 
 · Investigación web, entrada de datos y limpieza de hojas de cálculo
 
-[⬅️ Volver al Perfil Overview](https://github.com/giosalma) · 🇬🇧 [Read in English](./README.en.md)
+[⬅️ Volver al Índice del Portafolio](https://github.com/giosalma/giosalma/blob/main/es/README.md) · 🇬🇧 [Read in English](./README.en.md)
 
 > **Proyecto de práctica, no de un cliente real.** La base es una investigación propia sobre productos reales. Los 24 registros "crudos" son simulados.
 

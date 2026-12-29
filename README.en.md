@@ -2,7 +2,7 @@
 
 · Web research, data entry and spreadsheet cleaning
 
-[⬅️ Back to Portfolio Index](../giosalma/en/README.md) · 🇪🇸 [Ver en Español](./README.md)
+[⬅️ Back to Portfolio Index](https://github.com/giosalma/giosalma/blob/main/en/README.md) · 🇪🇸 [Ver en Español](./README.md)
 
 > **Practice project, not a real client.** The database is my own research on real products. The 24 "raw" records are simulated. The workbook is in Spanish.
 
